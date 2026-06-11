@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Campus Ride-share",
+  "description": "A real-time ride-sharing application for university campus commuting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
